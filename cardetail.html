@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vehicle Details | 4X Services</title>
+
+<link rel="icon" type="image/png" href="img/logo.png">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+<div class="container topbar-inner">
+
+<a href="tel:0745-961-7540">
+<i class="fa-solid fa-phone"></i> 0745-961-7540
+</a>
+
+<a href="mailto:info@4xservices.com">
+<i class="fa-solid fa-envelope"></i> info@4xservices.com
+</a>
+
+<span>
+<i class="fa-solid fa-location-dot"></i> Romford, England
+</span>
+
+</div>
+</div>
+
+
+<!-- HEADER -->
+<header class="site-header">
+
+<div class="container header-inner">
+
+<a href="index.html" class="brand">
+<img src="img/logo.png" alt="4X Services Logo">
+
+<div class="brand-text">
+<strong>4X Services</strong>
+<span>Vehicle Sales</span>
+</div>
+</a>
+
+<nav class="desktop-nav">
+<a href="index.html">Home</a>
+<a href="About.html">About</a>
+<a class="active" href="showroom.html">Showroom</a>
+<a href="Sell-Your-Car.html">Sell Your Car</a>
+<a href="Contact.html">Contact</a>
+</nav>
+
+<div class="header-actions">
+<a href="showroom.html" class="btn btn-outline">Back to Showroom</a>
+<a href="Contact.html" class="btn btn-primary">Enquire Now</a>
+</div>
+
+<button class="menu-toggle" id="menuToggle">
+<i class="fa-solid fa-bars"></i>
+</button>
+
+</div>
+
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+
+<div class="mobile-menu-top">
+
+<span>Menu</span>
+
+<button class="menu-close" id="menuClose">
+<i class="fa-solid fa-xmark"></i>
+</button>
+
+</div>
+
+<a href="index.html">Home</a>
+<a href="About.html">About</a>
+<a class="active" href="showroom.html">Showroom</a>
+<a href="Sell-Your-Car.html">Sell Your Car</a>
+<a href="Contact.html">Contact</a>
+
+<a href="Contact.html" class="mobile-cta">Enquire Now</a>
+
+</div>
+
+</header>
+
+
+
+<main>
+
+<!-- VEHICLE HERO -->
+<section class="vehicle-detail-page">
+
+<div class="container">
+
+<div class="vehicle-breadcrumb">
+
+<a href="index.html">Home</a>
+<span>/</span>
+
+<a href="showroom.html">Showroom</a>
+<span>/</span>
+
+<span id="car-name">Vehicle</span>
+
+</div>
+
+
+
+<div class="vehicle-hero-grid">
+
+
+<!-- GALLERY -->
+<div class="vehicle-gallery-panel">
+
+<div class="vehicle-gallery-main slider">
+
+<div class="slider-track">
+
+<img id="car-image01">
+<img id="car-image02">
+<img id="car-image03">
+<img id="car-image04">
+<img id="car-image05">
+<img id="car-image06">
+<img id="car-image07">
+<img id="car-image08">
+<img id="car-image09">
+<img id="car-image10">
+<img id="car-image11">
+<img id="car-image12">
+<img id="car-image13">
+<img id="car-image14">
+<img id="car-image15">
+<img id="car-image16">
+<img id="car-image17">
+<img id="car-image18">
+<img id="car-image19">
+<img id="car-image20">
+<img id="car-image21">
+<img id="car-image22">
+<img id="car-image23">
+<img id="car-image24">
+<img id="car-image25">
+<img id="car-image26">
+<img id="car-image27">
+<img id="car-image28">
+<img id="car-image29">
+<img id="car-image30">
+<img id="car-image31">
+<img id="car-image32">
+<img id="car-image33">
+<img id="car-image34">
+<img id="car-image35">
+<img id="car-image36">
+<img id="car-image37">
+<img id="car-image38">
+<img id="car-image39">
+<img id="car-image40">
+<img id="car-image41">
+<img id="car-image42">
+<img id="car-image43">
+<img id="car-image44">
+<img id="car-image45">
+<img id="car-image46">
+<img id="car-image47">
+<img id="car-image48">
+<img id="car-image49">
+<img id="car-image50">
+
+</div>
+
+
+<button class="nav prev">
+<i class="fa-solid fa-chevron-left"></i>
+</button>
+
+<button class="nav next">
+<i class="fa-solid fa-chevron-right"></i>
+</button>
+
+</div>
+
+
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+
+  <button class="lightbox-close" aria-label="Close image preview">&times;</button>
+
+  <img class="lightbox-img" id="lightboxImg" alt="Expanded vehicle image" />
+
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+</div>
+
+</div>
+
+
+
+<!-- CAR SUMMARY -->
+<aside class="vehicle-summary-panel">
+<span id="car-availability" class="availability-badge"></span>
+
+<h1 id="car-title">Vehicle Name</h1>
+
+<p id="car-subtitle">Model / Variant</p>
+
+
+<div class="vehicle-price-box">
+
+
+<strong style="color: #f7b71a; font-size: 1.5rem;" id="price">£0</strong>
+
+</div>
+
+
+<div class="vehicle-cta-row">
+
+<a href="tel:0745-961-7540" class="btn btn-primary">
+Call to Enquire
+</a>
+
+<a href="Contact.html#contact-form" class="btn btn-outline">
+Send Enquiry
+</a>
+
+</div>
+
+
+
+<div class="vehicle-key-specs">
+
+<div class="vechicle-left">
+<span>Registered</span>
+<strong id="registered"></strong>
+</div>
+
+<div class="vechicle-left">
+<span>Transmission</span>
+<strong id="transmission"></strong>
+</div>
+
+<div class="vechicle-left">
+<span>Mileage</span>
+<strong id="mileage"></strong>
+</div>
+
+<div class="vechicle-left">
+<span>Fuel Type</span>
+<strong id="fuel-type"></strong>
+</div>
+
+<div class="vechicle-left">
+<span>Body Type</span>
+<strong id="car-type"></strong>
+</div>
+
+<div class="vechicle-left">
+<span>Engine Size</span>
+<strong id="engine-size"></strong>
+</div>
+
+<div class="vechicle-left">
+<span>Colour</span>
+<strong id="colour"></strong>
+</div>
+
+<div class="vechicle-left">
+<span>Doors</span>
+<strong id="doors"></strong>
+</div>
+
+</div>
+
+</aside>
+
+</div>
+</div>
+</section>
+
+
+
+<!-- DETAILS -->
+<section class="vehicle-content-section">
+
+<div class="container vehicle-content-grid">
+
+<div class="vehicle-main-column">
+
+<h2 style="color: #f7b71a;">Vehicle Description</h2>
+
+<p id="vehicle-describe"></p>
+
+
+<h2 style="color: #f7b71a;">Features</h2>
+
+<ul class="vehicle-feature-list">
+
+<li id="feature-01"></li>
+<li id="feature-02"></li>
+<li id="feature-03"></li>
+<li id="feature-04"></li>
+
+</ul>
+
+
+<h2 style="color: #f7b71a;">Engine & Performance</h2>
+
+<table class="spec-table">
+
+<tr>
+<th>Specification</th>
+<th>Value</th>
+</tr>
+
+<tr><td style="color: #f7b71a;">0-62 mph</td><td id="zeroToSixty"></td></tr>
+<tr><td style="color: #f7b71a;">Top Speed</td><td id="topSpeed"></td></tr>
+<tr><td style="color: #f7b71a;">Max Power</td><td id="maxPower"></td></tr>
+<tr><td style="color: #f7b71a;">Max Torque</td><td id="maxTorque"></td></tr>
+<tr><td style="color: #f7b71a;">Engine Size</td><td id="engineSize"></td></tr>
+<tr><td style="color: #f7b71a;">Drive</td><td id="drive"></td></tr>
+<tr><td style="color: #f7b71a;">Gears</td><td id="gears"></td></tr>
+
+</table>
+
+</div>
+
+
+<aside class="vehicle-side-column">
+
+<h3>Opening Times</h3>
+
+<ul class="opening-times">
+
+<li><span>Monday</span><span>09:30 - 17:00</span></li>
+<li><span>Tuesday</span><span>09:30 - 17:00</span></li>
+<li><span>Wednesday</span><span>09:30 - 17:00</span></li>
+<li><span>Thursday</span><span>09:30 - 17:00</span></li>
+<li><span>Friday</span><span>09:30 - 17:00</span></li>
+<li><span>Saturday</span><span>09:30 - 16:30</span></li>
+<li><span>Sunday</span><span>By Appointment</span></li>
+
+</ul>
+
+</aside>
+
+</div>
+
+</section>
+
+</main>
+
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>4X Services LTD</h3>
+        <p>Car Sales & Vehicle Recovery Services</p>
+        <p>Serving Romford and surrounding areas</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="showroom.html">Cars for Sale</a></li>
+          <li><a href="4x services recovery.html">Recovery Services</a></li>
+          <li><a href="Sell-Your-Car.html">Sell Your Car</a></li>
+          <li><a href="index.html#scroll-here-001">Reviews</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Recovery Services</h4>
+        <ul>
+          <li>24/7 Vehicle Recovery</li>
+          <li>Accident Recovery</li>
+          <li>Breakdown Assistance</li>
+          <li>Secure Vehicle Transport</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact Us</h4>
+        <p>Romford, London</p>
+        <p><a href="tel:0745-961-7540">0745-961-7540</a></p>
+        <p><a href="mailto:info@4xservices.com">info@4xservices.com</a></p>
+        <p class="emergency">24/7 Recovery Line</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 4X Services LTD. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+<!-- ONLY SCRIPT -->
+<script src="car.js"></script>
+
+
+</body>
+</html>
